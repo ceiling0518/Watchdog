@@ -1,0 +1,4 @@
+requests>=2.31
+msal>=1.28
+zstandard>=0.22
+pycryptodomex>=3.20

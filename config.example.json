@@ -1,0 +1,17 @@
+{
+  "wechat": {
+    "root": "D:\\path\\to\\xwechat_files\\your_account",
+    "db_key": ""
+  },
+  "ai": {
+    "base_url": "https://api.deepseek.com",
+    "api_key": "",
+    "model": "deepseek-chat",
+    "temperature": 0.1
+  },
+  "todo": {
+    "enabled": false,
+    "client_id": "",
+    "list_name": "WeChat Tasks"
+  }
+}

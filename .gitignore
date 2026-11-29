@@ -1,0 +1,29 @@
+# Local runtime data and personal records
+data/
+logs/
+outputs/
+wechat_db_work/
+exports/
+promo/
+__pycache__/
+*.py[cod]
+
+# Secrets, account data, and token caches
+.ms_todo_token_cache.json
+wechat_ai_todo_config.json
+wechat_sync_config.json
+*.wdgconfig
+*.db
+*.sqlite
+
+# Generated review artifacts
+wechat_ai_todo_*_candidates.json
+wechat_ai_todo_*_curated.json
+wechat_ai_todo_*_records.json
+wechat_ai_todo_*_review.md
+
+# Editor and operating-system files
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
