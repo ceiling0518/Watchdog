@@ -51,6 +51,14 @@ python .\watchdog.py
 
 默认核心目录已配置为仓库内的 `core`，无需再指向旧版本目录。
 
+## 配置大模型识别待办
+
+在 Watchdog 的「连接与 AI」页面填写 OpenAI 兼容服务的 **AI Base URL、AI 模型名称和 AI API Key**，保存后先运行一次「按范围扫描并生成复核」。如果使用 DeepSeek，Base URL 可填 `https://api.deepseek.com`，模型名称以服务商为你的账号提供的模型 ID 为准。
+
+扫描时，关键词先筛出候选消息，接着大模型结合聊天上下文判断是否有具体、尚未完成的行动，识别责任对象和截止日期，并将闲聊、客套和已完成回执筛掉。证据不足的条目会留在复核结果里。建议先查看复核清单，再决定是否同步到 Microsoft To Do。
+
+配置在线模型后，候选消息及其相关上下文会发送给所选模型服务商用于判断。
+
 ## To Do 连接
 
 Watchdog 通过 Microsoft Graph 的设备代码授权访问 `Tasks.ReadWrite`。请在 Microsoft Entra 管理中心创建或使用一个公共客户端应用，并把 Client ID 填入图形界面。首次读取或同步时按设备代码提示完成登录；令牌缓存只保存在本机 `core/.ms_todo_token_cache.json`，已被 `.gitignore` 排除。
